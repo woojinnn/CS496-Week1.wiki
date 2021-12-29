@@ -9,7 +9,7 @@
 - 업무분배
 
 ## Todo
-- 우진
+- 우진:  
 RecyclerView 공부 및 intent 사용한 탭 전환 구현
-- 선우
+- 선우:  
 </details>
