@@ -1,5 +1,6 @@
 <details>
 <summary>20211229</summary>
+
 ## Done
 - 아이스브레이킹
 - Android Studio dev setting
