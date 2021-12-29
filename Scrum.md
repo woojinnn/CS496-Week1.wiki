@@ -1,6 +1,5 @@
 <details>
 <summary>20211229</summary>
-<div markdown="1">       
 # Done
 - Android Studio dev setting
 - Created git repo
