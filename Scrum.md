@@ -7,6 +7,9 @@
 * Room Database 생성 완료  
 * RecyclerView Adapter 등 기초적인 작업 완료  
 - 선우: 
+* RecyclerView Adapter, Holder 및 xml 파일 구현
+* grid 형식으로 이미지 보여주는 UI 틀 완성
+
 ## Todo
 - 우진:  
 * UI 디테일 완성
@@ -14,6 +17,9 @@
 * 다이얼 연동
 * 연락처 연동
 - 선우:  
+* 크롤링으로 검색어에 대한 상위 10~15개의 이미지 불러오기
+* 이미지 클릭 시 해당 URL 로 이동 혹은 나의 갤러리로 불러오기
+* 버튼, 세부창 등 UI 추가 구현
 </details>
 
 <details>
