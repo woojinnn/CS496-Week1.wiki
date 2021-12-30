@@ -1,4 +1,22 @@
 <details>
+<summary>20211230</summary>
+
+## Done
+- 우진: 
+* UI 큰 틀 완성  
+* Room Database 생성 완료  
+* RecyclerView Adapter 등 기초적인 작업 완료  
+- 선우: 
+## Todo
+- 우진:  
+* UI 디테일 완성
+* Room Database insert/delete 구현
+* 다이얼 연동
+* 연락처 연동
+- 선우:  
+</details>
+
+<details>
 <summary>20211229</summary>
 
 ## Done
