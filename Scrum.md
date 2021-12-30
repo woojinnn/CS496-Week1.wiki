@@ -11,6 +11,9 @@
 * grid 형식으로 이미지 보여주는 UI 틀 완성
 
 ## Todo
+- 공통:  
+* Activity -> fragment  
+* Tab 구현
 - 우진:  
 * UI 디테일 완성
 * Room Database insert/delete 구현
